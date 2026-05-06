@@ -5,6 +5,8 @@ const SITE = "https://smarttoolshub.lovable.app";
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {
+    // @ts-expect-error - server handlers
+
     handlers: {
       GET: async () => {
         const today = new Date().toISOString().split("T")[0];
