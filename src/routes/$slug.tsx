@@ -10,7 +10,7 @@ import BudgetCalculator from "@/tools/BudgetCalculator";
 import DistanceCalculator from "@/tools/DistanceCalculator";
 import TextTools from "@/tools/TextTools";
 
-const COMPONENTS: Record<string, () => JSX.Element> = {
+const COMPONENTS: Record<string, React.ComponentType> = {
   "currency-converter": CurrencyConverter,
   "unit-converter": UnitConverter,
   "budget-calculator": BudgetCalculator,
